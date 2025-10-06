@@ -27,7 +27,7 @@
 
 -------------------------------------------------------------------*/
 
-$primary-color: #5a6778;
+$primary-color: #785a5a;
 $seconday-color: #020202;
 $white-color: #ffffff;
 $heading-color: #111111;
@@ -40,7 +40,7 @@ $para-color: #6e6e6e;
 html,
 body {
     height: 100%;
-    font-family: 'Open Sans', sans-serif;
+    font-family: "Open Sans", sans-serif;
     -webkit-font-smoothing: antialiased;
     font-smoothing: antialiased;
 }
@@ -54,7 +54,7 @@ h6 {
     margin: 0;
     color: #111111;
     font-weight: 400;
-    font-family: 'Quantico', sans-serif;
+    font-family: "Quantico", sans-serif;
 }
 
 h1 {
@@ -83,7 +83,7 @@ h6 {
 
 p {
     font-size: 15px;
-    font-family: 'Open Sans', sans-serif;
+    font-family: "Open Sans", sans-serif;
     color: #666666;
     font-weight: 400;
     line-height: 26px;
@@ -170,7 +170,7 @@ ol {
     background: $primary-color;
     text-transform: uppercase;
     font-weight: 700;
-    font-family: 'Quantico', sans-serif;
+    font-family: "Quantico", sans-serif;
 }
 
 .site-btn {
@@ -179,7 +179,7 @@ ol {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2px;
-    font-family: 'Quantico', sans-serif;
+    font-family: "Quantico", sans-serif;
     display: inline-block;
     padding: 14px 30px 12px;
     background: $primary-color;
@@ -376,7 +376,7 @@ ol {
                 display: block;
                 padding: 32px 8px 30px;
                 position: relative;
-                font-family: 'Quantico', sans-serif;
+                font-family: "Quantico", sans-serif;
                 &:after {
                     position: absolute;
                     left: 0;
@@ -384,7 +384,7 @@ ol {
                     height: 3px;
                     width: 100%;
                     background: $primary-color;
-                    content: '';
+                    content: "";
                     opacity: 0;
                     -webkit-transition: all 0.3s;
                     -o-transition: all 0.3s;
@@ -689,7 +689,7 @@ ol {
                 position: absolute;
                 right: -33px;
                 top: -1px;
-                content: '|';
+                content: "|";
                 color: #d7d7d7;
             }
             &:last-child {
@@ -728,7 +728,7 @@ ol {
             width: 100%;
             height: 100%;
             background: rgba(0, 0, 0, 0.6);
-            content: '';
+            content: "";
             z-index: -1;
             opacity: 0;
             -webkit-transition: all 0.3s;
@@ -816,7 +816,7 @@ ol {
         display: inline-block;
         padding: 15px 102px 13px;
         background: #000606;
-        font-family: 'Quantico', sans-serif;
+        font-family: "Quantico", sans-serif;
     }
 }
 
@@ -955,8 +955,8 @@ ol {
                 position: absolute;
                 right: -18px;
                 top: 1px;
-                content: '\35';
-                font-family: 'ElegantIcons';
+                content: "\35";
+                font-family: "ElegantIcons";
             }
         }
         span {
@@ -1133,7 +1133,7 @@ ol {
         top: -12px;
         background-image: url(. img/testimonial/quote.png);
         background-repeat: no-repeat;
-        content: '';
+        content: "";
         height: 26px;
         width: 26px;
         background-color: #ffffff;
@@ -1240,7 +1240,7 @@ ol {
         height: 73px;
         width: 150px;
         background: $white-color;
-        content: '';
+        content: "";
         border-top-left-radius: 75px;
         border-top-right-radius: 75px;
         z-index: -1;
@@ -1382,7 +1382,7 @@ ol {
                 top: -1px;
                 color: #e1e1e1;
                 opacity: 0.5;
-                content: '|';
+                content: "|";
             }
             &:last-child {
                 margin-right: 0;
@@ -1535,7 +1535,7 @@ ol {
                     position: absolute;
                     right: -17px;
                     top: -1px;
-                    content: '|';
+                    content: "|";
                 }
                 &:last-child {
                     margin-right: 0;
@@ -1598,7 +1598,7 @@ ol {
                 height: 3px;
                 width: 95px;
                 background: #e1e1e1;
-                content: '';
+                content: "";
             }
         }
         .bi-feature-post {
@@ -1710,8 +1710,8 @@ ol {
                     position: absolute;
                     right: -18px;
                     top: 1px;
-                    content: '\35';
-                    font-family: 'ElegantIcons';
+                    content: "\35";
+                    font-family: "ElegantIcons";
                 }
             }
             span {
@@ -1738,7 +1738,7 @@ ol {
                     position: absolute;
                     right: -17px;
                     top: -1px;
-                    content: '|';
+                    content: "|";
                 }
                 &:last-child {
                     margin-right: 0;
@@ -1773,7 +1773,7 @@ ol {
             width: 45px;
             background-repeat: no-repeat;
             background-color: $white-color;
-            content: '';
+            content: "";
         }
         p {
             font-size: 20px;
@@ -2125,7 +2125,7 @@ ol {
             width: 100%;
             height: 100%;
             background: rgba(0, 0, 0, 0.6);
-            content: '';
+            content: "";
             z-index: -1;
             opacity: 0;
             -webkit-transition: all 0.3s;
@@ -2214,7 +2214,7 @@ ol {
                         position: absolute;
                         right: -20px;
                         top: -2px;
-                        content: '|';
+                        content: "|";
                     }
                     &:last-child {
                         margin-right: 0;
